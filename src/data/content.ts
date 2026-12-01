@@ -157,7 +157,7 @@ export const PROJECTS: Project[] = [
     ],
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     viz: 'site',
-    href: 'https://github.com/hridyamunjal/portfolio',
+    href: 'https://github.com/hridyamunjal/portfolio-scrapbook',
   },
 ]
 

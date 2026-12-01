@@ -55,7 +55,6 @@ public/
 ## Before launch
 
 - [ ] Set `PROFILE.siteUrl` in `src/data/content.ts` to the deployed domain (used by the terminal egg).
-- [ ] Point the "This Scrapbook" project `href` at this repo once it has its own GitHub remote.
 - [ ] Optional: add the two remaining loader greetings to `GREETINGS` once confirmed.
 
 ## Accessibility & motion
