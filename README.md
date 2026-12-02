@@ -1,5 +1,7 @@
 # Hridya Munjal — Scrapbook Portfolio (v3)
 
+**Live:** https://hridyamunjal.github.io/portfolio-scrapbook/
+
 A hand-made, scroll-choreographed portfolio for data-science and quant-finance roles.
 Built on Vite + React 19 + TypeScript + Tailwind CSS v4 + Framer Motion.
 
@@ -52,10 +54,9 @@ public/
 └── secret                   # plain-text easter egg for `curl -s <site>/secret`
 ```
 
-## Before launch
+## Optional
 
-- [ ] Set `PROFILE.siteUrl` in `src/data/content.ts` to the deployed domain (used by the terminal egg).
-- [ ] Optional: add the two remaining loader greetings to `GREETINGS` once confirmed.
+- Add the two remaining loader greetings to `GREETINGS` once confirmed.
 
 ## Accessibility & motion
 
@@ -67,4 +68,6 @@ public/
 
 ## Deploying
 
-Static SPA with a single route, so any static host works (Vercel, Netlify, Cloudflare Pages, GitHub Pages).
+Every push to `main` runs `.github/workflows/deploy.yml`, which tests, builds and publishes to GitHub Pages.
+The build sets `GITHUB_PAGES=true`, so Vite serves from `/portfolio-scrapbook/`. Local dev and preview still
+serve from `/`. If you move to a custom domain, drop that `base` and update `PROFILE.siteUrl`.

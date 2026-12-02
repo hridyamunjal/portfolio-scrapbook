@@ -24,8 +24,8 @@ export const PROFILE = {
   email: 'hridyamunjal@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hridyamunjal',
   github: 'https://github.com/hridyamunjal',
-  resumeHref: '/resume.pdf',
-  siteUrl: 'https://hridyamunjal.dev',
+  resumeHref: `${import.meta.env.BASE_URL}resume.pdf`,
+  siteUrl: 'https://hridyamunjal.github.io/portfolio-scrapbook',
 } as const
 
 export const GREETINGS = [
@@ -37,7 +37,7 @@ export const GREETINGS = [
 export const NAV = [
   { label: 'about', href: '#about', scribble: 'circle' },
   { label: 'work', href: '#work', scribble: 'underline' },
-  { label: 'résumé', href: '/resume.pdf', scribble: 'zigzag', external: true },
+  { label: 'résumé', href: `${import.meta.env.BASE_URL}resume.pdf`, scribble: 'zigzag', external: true },
   { label: 'connect', href: '#connect', scribble: 'box' },
 ] as const
 
